@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main-section{
+    max-height: 820px;
+    display: flex;
+    background-color: rgb(216, 209, 199);
+    height: 100vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-content{
+    max-width: 1280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 20rem;
+    width: 45rem;
+    font-weight: bolder;
+    font-size: 7.5rem;
+    background-color: blanchedalmond;
+    padding: 1rem;
+    margin: 1rem;
+    border: solid rgb(12, 12, 12) 2px;
+    border-radius: 5px;
+    gap: 1.72rem;
+}
+
+#clock{
+    color: rgb(40, 36, 36);
+}
+
+#button{
+    background-color: rgb(0, 140, 255);
+    color: white;
+    height: 2.5rem;
+    width: 10rem;
+    padding: 0.21rem;
+    margin: 0.1rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: large;
+    box-shadow: 5px 5px 2.5px gray;
+}
+
+#button:hover{
+    background-color: rgb(53, 53, 254);
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 750px){
+    .main-content {
+        width: 90%;
+        height: auto;
+        font-size: 4rem;
+        padding: 0.5rem;
+        gap: 1rem;
+    }
+
+    #button {
+        width: 8rem;
+        height: 2rem;
+        font-size: medium;
+    }
+}
+
+@media screen and (max-width: 500px){
+    .main-content {
+        font-size: 3rem;
+        width: 95%;
+        padding: 0.5rem;
+    }
+
+    #button {
+        width: 7rem;
+        height: 1.8rem;
+        font-size: small;
+    }
+}
